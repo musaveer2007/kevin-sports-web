@@ -1,0 +1,161 @@
+/* ============================================================
+   KEVIN SPORTS — Design System Tokens
+   Premium Sports Destination
+   ============================================================ */
+
+:root {
+  /* ── Color Palette ────────────────────────────────────── */
+  --color-primary: #A855F7;
+  --color-primary-light: #C084FC;
+  --color-primary-dark: #9333EA;
+  --color-primary-glow: rgba(168, 85, 247, 0.4);
+  --color-primary-subtle: rgba(168, 85, 247, 0.08);
+
+  --color-secondary: #09090b;
+  --color-secondary-light: #18181b;
+
+  --color-accent: #6366F1;
+  --color-accent-glow: rgba(99, 102, 241, 0.3);
+  --color-accent-subtle: rgba(99, 102, 241, 0.08);
+
+  --color-bg: #09090b;
+  --color-bg-elevated: #18181b;
+  --color-bg-card: #0c0c0e;
+  --color-bg-card-hover: #1f1f22;
+  --color-bg-glass: rgba(9, 9, 11, 0.6);
+  --color-bg-glass-hover: rgba(9, 9, 11, 0.8);
+
+  --color-white: #FFFFFF;
+  --color-white-90: rgba(255, 255, 255, 0.9);
+  --color-white-70: rgba(255, 255, 255, 0.7);
+  --color-white-50: rgba(255, 255, 255, 0.5);
+  --color-white-30: rgba(255, 255, 255, 0.3);
+  --color-white-15: rgba(255, 255, 255, 0.15);
+  --color-white-08: rgba(255, 255, 255, 0.08);
+  --color-white-04: rgba(255, 255, 255, 0.04);
+
+  --color-success: #22C55E;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+  --color-info: #3B82F6;
+
+  /* ── Gradients ────────────────────────────────────────── */
+  --gradient-primary: linear-gradient(135deg, #A855F7 0%, #6366F1 100%);
+  --gradient-dark: linear-gradient(180deg, #18181b 0%, #09090b 100%);
+  --gradient-card: linear-gradient(145deg, rgba(255,255,255,0.04) 0%, rgba(255,255,255,0.01) 100%);
+  --gradient-hero: linear-gradient(180deg, transparent 0%, rgba(9,9,11,0.6) 40%, #09090b 100%);
+  --gradient-text: linear-gradient(135deg, #FFFFFF 0%, rgba(255,255,255,0.7) 100%);
+  --gradient-accent: linear-gradient(135deg, #6366F1 0%, #A855F7 100%);
+  --gradient-glow: radial-gradient(circle, var(--color-primary-glow) 0%, transparent 70%);
+
+  /* ── Typography ───────────────────────────────────────── */
+  --font-primary: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-secondary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  --text-hero: clamp(4rem, 10vw, 10rem);
+  --text-display: clamp(3rem, 6vw, 6rem);
+  --text-h1: clamp(2.5rem, 5vw, 4.5rem);
+  --text-h2: clamp(2rem, 4vw, 3.5rem);
+  --text-h3: clamp(1.5rem, 3vw, 2.25rem);
+  --text-h4: clamp(1.25rem, 2vw, 1.75rem);
+  --text-h5: clamp(1.1rem, 1.5vw, 1.375rem);
+  --text-body-lg: 1.125rem;
+  --text-body: 1rem;
+  --text-body-sm: 0.875rem;
+  --text-caption: 0.75rem;
+  --text-overline: 0.6875rem;
+
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --weight-extrabold: 800;
+  --weight-black: 900;
+
+  --leading-tight: 0.95;
+  --leading-snug: 1.1;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.7;
+  --tracking-tight: -0.03em;
+  --tracking-normal: 0;
+  --tracking-wide: 0.05em;
+  --tracking-wider: 0.1em;
+  --tracking-widest: 0.2em;
+
+  /* ── Spacing ──────────────────────────────────────────── */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+  --space-2xl: 3rem;
+  --space-3xl: 4rem;
+  --space-4xl: 6rem;
+  --space-5xl: 8rem;
+  --space-6xl: 12rem;
+  --space-section: clamp(5rem, 12vh, 10rem);
+
+  /* ── Layout ───────────────────────────────────────────── */
+  --container-max: 1400px;
+  --container-wide: 1600px;
+  --container-narrow: 900px;
+  --container-padding: clamp(1.25rem, 4vw, 3rem);
+  --grid-gap: clamp(1rem, 2vw, 2rem);
+
+  /* ── Borders ──────────────────────────────────────────── */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+  --radius-full: 9999px;
+  --border-subtle: 1px solid rgba(17, 24, 39, 0.06);
+  --border-light: 1px solid rgba(17, 24, 39, 0.1);
+  --border-medium: 1px solid rgba(17, 24, 39, 0.15);
+  --border-primary: 1px solid rgba(0, 191, 255, 0.3);
+
+  /* ── Shadows ──────────────────────────────────────────── */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 20px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.12);
+  --shadow-xl: 0 16px 64px rgba(0, 0, 0, 0.16);
+  --shadow-glow-primary: 0 0 40px rgba(0, 191, 255, 0.3);
+  --shadow-glow-accent: 0 0 40px rgba(30, 58, 138, 0.2);
+  --shadow-card: 0 4px 30px rgba(0, 0, 0, 0.06);
+  --shadow-card-hover: 0 12px 50px rgba(0, 0, 0, 0.12);
+  --shadow-inset: inset 0 1px 0 rgba(255, 255, 255, 0.5);
+
+  /* ── Transitions ──────────────────────────────────────── */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  --duration-instant: 100ms;
+  --duration-fast: 200ms;
+  --duration-normal: 350ms;
+  --duration-slow: 500ms;
+  --duration-slower: 700ms;
+  --duration-slowest: 1000ms;
+
+  --transition-base: all var(--duration-normal) var(--ease-out-expo);
+  --transition-fast: all var(--duration-fast) var(--ease-out-expo);
+  --transition-slow: all var(--duration-slow) var(--ease-out-expo);
+  --transition-transform: transform var(--duration-normal) var(--ease-out-expo);
+  --transition-opacity: opacity var(--duration-normal) var(--ease-out-expo);
+  --transition-color: color var(--duration-fast) ease;
+
+  /* ── Z-Index Scale ────────────────────────────────────── */
+  --z-base: 1;
+  --z-dropdown: 100;
+  --z-sticky: 200;
+  --z-fixed: 300;
+  --z-overlay: 400;
+  --z-modal: 500;
+  --z-toast: 600;
+  --z-cursor: 9999;
+}

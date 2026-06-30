@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Kevin Sports — Premium Sports Equipment & Football Turf Booking</title>
+<meta name="description" content="Kevin Sports: Your ultimate sports destination. Premium cricket, football, badminton equipment and professional football turf booking on Kodur Road.">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/navigation.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/sections.css">
+<link rel="stylesheet" href="css/responsive.css">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏆</text></svg>">
+</head>
+<body>
+
+<!-- Loader Removed for faster access -->
+
+<!-- CURSOR GLOW -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- NAV -->
+<nav class="nav" id="mainNav">
+  <div class="nav__inner">
+    <a href="#" class="nav__logo"><div class="nav__logo-icon">K</div>KEVIN<span>SPORTS</span></a>
+    <div class="nav__links" id="navLinks">
+      <a href="#categories" class="nav__link">Shop</a>
+      <a href="#bestsellers" class="nav__link">Best Sellers</a>
+      <a href="#turf" class="nav__link">Book Turf</a>
+      <a href="#tournaments" class="nav__link">Events</a>
+      <a href="#contact" class="nav__link">Contact</a>
+    </div>
+    <div class="nav__actions">
+      <button class="nav__cart" id="cartBtn" aria-label="Cart">🛒<span class="nav__cart-count">3</span></button>
+      <a href="#turf" class="btn btn--primary btn--sm nav__cta">Book Turf</a>
+      <div class="nav__toggle" id="navToggle"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+  <div class="hero__canvas" id="heroCanvas"></div>
+  <div class="hero__overlay"></div>
+  <div class="hero__particles" id="heroParticles"></div>
+  <div class="hero__content">
+    <div class="hero__badge reveal"><span class="hero__badge-dot"></span><span class="hero__badge-text">Premium Sports Destination</span></div>
+    <h1 class="hero__title reveal">
+      <span>PLAY HARD.</span>
+      <span class="highlight">WIN BIG.</span>
+    </h1>
+    <p class="hero__subtitle reveal">Premium sports equipment and professional football turf booking — all in one place.</p>
+    <div class="hero__actions reveal">
+      <a href="#bestsellers" class="btn btn--primary btn--lg">Shop Now <span class="btn__arrow">→</span></a>
+      <a href="#turf" class="btn btn--outline btn--lg">Book Turf <span class="btn__arrow">→</span></a>
+    </div>
+  </div>
+  <div class="hero__scroll"><span>Scroll</span><div class="hero__scroll-line"></div></div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="section" id="categories">
+  <div class="container">
+    <div class="section__header">
+      <div class="section__overline reveal">Shop By Sport</div>
+      <h2 class="section__title reveal">Choose Your Game</h2>
+      <p class="section__subtitle reveal">From pitch to court, we've got every sport covered with premium equipment.</p>
+    </div>
+    <div class="categories__grid">
+      <div class="category-card reveal" data-sport="football">
+        <div class="category-card__bg" style="background:url('assets/images/football.png') center/cover;"></div>
+        <div class="category-card__arrow">→</div>
+        <div class="category-card__content"><div class="category-card__icon">⚽</div><h3 class="category-card__name">Football</h3><span class="category-card__count">45+ Products</span></div>
+      </div>
+      <div class="category-card reveal" data-sport="cricket">
+        <div class="category-card__bg" style="background:url('assets/images/cricket.png') center/cover;"></div>
+        <div class="category-card__arrow">→</div>
+        <div class="category-card__content"><div class="category-card__icon">🏏</div><h3 class="category-card__name">Cricket</h3><span class="category-card__count">60+ Products</span></div>
+      </div>
+      <div class="category-card reveal" data-sport="badminton">
+        <div class="category-card__bg" style="background:url('assets/images/badminton.png') center/cover;"></div>
+        <div class="category-card__arrow">→</div>
+        <div class="category-card__content"><div class="category-card__icon">🏸</div><h3 class="category-card__name">Badminton</h3><span class="category-card__count">30+ Products</span></div>
+      </div>
+      <div class="category-card reveal" data-sport="basketball">
+        <div class="category-card__bg" style="background:url('assets/images/basketball.png') center/cover;"></div>
+        <div class="category-card__arrow">→</div>
+        <div class="category-card__content"><div class="category-card__icon">🏀</div><h3 class="category-card__name">Basketball</h3><span class="category-card__count">20+ Products</span></div>
+      </div>
+      <div class="category-card reveal" data-sport="volleyball">
+        <div class="category-card__bg" style="background:linear-gradient(135deg,#0d1a00,#1a0d1a);"></div>
+        <div class="category-card__arrow">→</div>
+        <div class="category-card__content"><div class="category-card__icon">🏐</div><h3 class="category-card__name">Volleyball</h3><span class="category-card__count">15+ Products</span></div>
+      </div>
+      <div class="category-card reveal" data-sport="shoes">
+        <div class="category-card__bg" style="background:url('assets/images/shoes.png') center/cover;"></div>
+        <div class="category-card__arrow">→</div>
+        <div class="category-card__content"><div class="category-card__icon">👟</div><h3 class="category-card__name">Sports Shoes</h3><span class="category-card__count">50+ Products</span></div>
+      </div>
+      <div class="category-card reveal" data-sport="accessories">
+        <div class="category-card__bg" style="background:url('assets/images/accessories.png') center/cover;"></div>
+        <div class="category-card__arrow">→</div>
+        <div class="category-card__content"><div class="category-card__icon">🎒</div><h3 class="category-card__name">Accessories</h3><span class="category-card__count">80+ Products</span></div>
+      </div>
+      <div class="category-card reveal" data-sport="training">
+        <div class="category-card__bg" style="background:url('assets/images/training.png') center/cover;"></div>
+        <div class="category-card__arrow">→</div>
+        <div class="category-card__content"><div class="category-card__icon">💪</div><h3 class="category-card__name">Training Gear</h3><span class="category-card__count">35+ Products</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BEST SELLERS -->
+<section class="section" id="bestsellers">
+  <div class="container">
+    <div class="section__header">
+      <div class="section__overline reveal">Top Picks</div>
+      <h2 class="section__title reveal">Best Sellers</h2>
+      <p class="section__subtitle reveal">Champions choose champions. Our most loved equipment.</p>
+    </div>
+    <div class="bestsellers__tabs reveal">
+      <button class="bestsellers__tab active" data-filter="all">All</button>
+      <button class="bestsellers__tab" data-filter="football">Football</button>
+      <button class="bestsellers__tab" data-filter="cricket">Cricket</button>
+      <button class="bestsellers__tab" data-filter="badminton">Badminton</button>
+      <button class="bestsellers__tab" data-filter="shoes">Shoes</button>
+    </div>
+    <div class="bestsellers__grid" id="productsGrid"></div>
+  </div>
+</section>
+
+<!-- BRANDS MARQUEE -->
+<section class="brands" id="brands">
+  <div class="divider"></div>
+  <div class="section__header"><div class="section__overline reveal">Trusted Brands</div><h2 class="section__title reveal">We Partner With The Best</h2></div>
+  <div class="brands__track" id="brandsTrack"></div>
+  <div class="divider"></div>
+</section>
+
+<!-- TURF -->
+<section class="section turf" id="turf">
+  <div class="container">
+    <div class="section__header">
+      <div class="section__overline reveal">⚽ Football Turf</div>
+      <h2 class="section__title reveal">Book Your Game</h2>
+      <p class="section__subtitle reveal">Premium football turf on Kodur Road. Professional-grade pitch with floodlights for day and night matches.</p>
+    </div>
+    <div class="turf__hero reveal">
+      <div class="turf__hero-bg"></div>
+      <div class="turf__hero-content">
+        <div class="turf__hero-badge">🟢 Open Now</div>
+        <h3 class="turf__hero-title">Kevin Sports<br><span class="text-primary">Football Turf</span></h3>
+        <p class="turf__hero-desc">Professional 5-a-side and 7-a-side artificial turf with FIFA-quality grass. Located on Kodur Road with ample parking and full amenities.</p>
+        <div class="pricing-card pricing-card--featured" style="max-width: 300px; text-align: left; background: var(--color-bg); padding: var(--space-lg); margin-bottom: var(--space-lg);">
+          <div class="pricing-card__slot" style="font-size: var(--text-body); color: var(--color-white-70);">Fixed Price</div>
+          <div class="pricing-card__price" style="font-size: var(--text-h2); margin: var(--space-xs) 0;">₹500</div>
+          <div class="pricing-card__unit" style="margin-bottom: 0;">per hour (Any Time)</div>
+        </div>
+        <a href="https://wa.me/919876543210?text=Hi!%20I'd%20like%20to%20book%20the%20football%20turf" class="btn btn--accent btn--lg" target="_blank">Reserve Your Slot <span class="btn__arrow">→</span></a>
+      </div>
+      <div class="turf__hero-visual"><div class="field-lines"></div><div class="center-circle"></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TOURNAMENTS -->
+<section class="section" id="tournaments">
+  <div class="container">
+    <div class="section__header">
+      <div class="section__overline reveal">🏆 Upcoming Events</div>
+      <h2 class="section__title reveal">Tournaments & Competitions</h2>
+      <p class="section__subtitle reveal">Compete, win, and make memories on our professional turf.</p>
+    </div>
+    <div class="tournaments__grid" id="tournamentsGrid"></div>
+  </div>
+</section>
+
+<!-- WHY KEVIN SPORTS -->
+<section class="section" id="why">
+  <div class="container">
+    <div class="section__header">
+      <div class="section__overline reveal">Why Choose Us</div>
+      <h2 class="section__title reveal">The Kevin Sports Advantage</h2>
+    </div>
+    <div class="why__grid" id="whyGrid"></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section" id="reviews">
+  <div class="container">
+    <div class="section__header">
+      <div class="section__overline reveal">Testimonials</div>
+      <h2 class="section__title reveal">What Our Community Says</h2>
+    </div>
+    <div class="reviews__track" id="reviewsTrack"></div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section class="section" id="instagram">
+  <div class="container--wide">
+    <div class="section__header" style="padding:0 var(--container-padding)">
+      <div class="section__overline reveal">@kevinsports</div>
+      <h2 class="section__title reveal">Follow Us On Instagram</h2>
+    </div>
+    <div class="instagram__grid" id="instaGrid"></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section__header">
+      <div class="section__overline reveal">FAQ</div>
+      <h2 class="section__title reveal">Frequently Asked Questions</h2>
+    </div>
+    <div class="container--narrow" style="margin:0 auto">
+      <div id="faqAccordion"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section__header">
+      <div class="section__overline reveal">Get In Touch</div>
+      <h2 class="section__title reveal">Contact Kevin Sports</h2>
+    </div>
+    <div class="contact__grid">
+      <div class="reveal">
+        <div class="contact__info-card"><div class="contact__info-icon">📍</div><div><div class="contact__info-label">Store Location</div><div class="contact__info-value">Kodur Road, Near Bus Stand</div></div></div>
+        <div class="contact__info-card"><div class="contact__info-icon">📞</div><div><div class="contact__info-label">Phone</div><div class="contact__info-value"><a href="tel:+919876543210">+91 98765 43210</a></div></div></div>
+        <div class="contact__info-card"><div class="contact__info-icon">✉️</div><div><div class="contact__info-label">Email</div><div class="contact__info-value"><a href="mailto:info@kevinsports.in">info@kevinsports.in</a></div></div></div>
+        <div class="contact__info-card"><div class="contact__info-icon">🕐</div><div><div class="contact__info-label">Store Hours</div><div class="contact__info-value">Mon–Sat: 9AM – 9PM | Sun: 10AM – 6PM</div></div></div>
+        <div class="contact__info-card"><div class="contact__info-icon">⚽</div><div><div class="contact__info-label">Turf Hours</div><div class="contact__info-value">6AM – 11PM (All 7 Days)</div></div></div>
+      </div>
+      <div class="contact__form reveal">
+        <h3 style="font-size:var(--text-h4);margin-bottom:var(--space-xl)">Send Us a Message</h3>
+        <div class="contact__form-row"><div class="contact__form-group"><label>Full Name</label><input type="text" class="input" placeholder="Your name"></div><div class="contact__form-group"><label>Phone</label><input type="tel" class="input" placeholder="+91"></div></div>
+        <div class="contact__form-group"><label>Email</label><input type="email" class="input" placeholder="email@example.com"></div>
+        <div class="contact__form-group"><label>Subject</label><select class="input"><option>General Inquiry</option><option>Turf Booking</option><option>Bulk Order</option><option>Tournament</option><option>Custom Jerseys</option></select></div>
+        <div class="contact__form-group"><label>Message</label><textarea class="input textarea" placeholder="How can we help you?"></textarea></div>
+        <button class="btn btn--primary btn--lg" style="width:100%">Send Message <span class="btn__arrow">→</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" id="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="footer__logo"><div class="nav__logo-icon">K</div>KEVIN<span>SPORTS</span></div>
+        <p class="footer__desc">Your ultimate sports destination. Premium equipment, professional football turf, and a community that lives and breathes sports.</p>
+        <div class="footer__socials">
+          <a href="#" class="footer__social" aria-label="Instagram">📷</a>
+          <a href="#" class="footer__social" aria-label="Facebook">📘</a>
+          <a href="#" class="footer__social" aria-label="YouTube">▶️</a>
+          <a href="#" class="footer__social" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div><h4 class="footer__heading">Shop</h4><a href="#" class="footer__link">Football</a><a href="#" class="footer__link">Cricket</a><a href="#" class="footer__link">Badminton</a><a href="#" class="footer__link">Basketball</a><a href="#" class="footer__link">Shoes</a><a href="#" class="footer__link">Accessories</a></div>
+      <div><h4 class="footer__heading">Services</h4><a href="#turf" class="footer__link">Book Turf</a><a href="#" class="footer__link">Custom Jerseys</a><a href="#" class="footer__link">Bulk Orders</a><a href="#tournaments" class="footer__link">Tournaments</a><a href="#" class="footer__link">Coaching</a><a href="#" class="footer__link">Corporate Events</a></div>
+      <div><h4 class="footer__heading">Company</h4><a href="#" class="footer__link">About Us</a><a href="#" class="footer__link">Careers</a><a href="#faq" class="footer__link">FAQ</a><a href="#contact" class="footer__link">Contact</a><a href="#" class="footer__link">Privacy Policy</a><a href="#" class="footer__link">Terms</a></div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Kevin Sports. All rights reserved.</span>
+      <div class="footer__payments">💳 Visa &nbsp; Mastercard &nbsp; UPI &nbsp; COD</div>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank" aria-label="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.789 23.492a.5.5 0 00.611.611l4.458-1.495A11.96 11.96 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.336 0-4.512-.767-6.262-2.063l-.437-.344-3.168 1.062 1.062-3.168-.344-.437A9.956 9.956 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10z"/></svg>
+</a>
+
+<!-- BACK TO TOP -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<!-- SCRIPTS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" crossorigin="anonymous" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" crossorigin="anonymous" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" crossorigin="anonymous" defer></script>
+<script src="js/three-scene.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>
