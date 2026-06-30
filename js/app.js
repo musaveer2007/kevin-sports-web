@@ -230,10 +230,27 @@ function renderReviews() {
 
 /* ── Instagram ──────────────────────────────────────────── */
 function renderInstagram() {
-  const colors = ['#1a0500','#0a1a0a','#1a1000','#001a1a','#0d001a','#1a0d00','#0a0a1a','#1a0a0a','#001a0d','#1a1a0d','#0d1a00','#1a001a'];
-  const emojis = ['⚽','🏏','🏸','🏀','🏐','👟','🏆','💪','🎯','🏃','⛹️','🤸'];
-  document.getElementById('instaGrid').innerHTML = Array.from({ length: 12 }, (_, i) => `
-    <div class="instagram__item" style="background:${colors[i]};display:flex;align-items:center;justify-content:center;font-size:2.5rem">${emojis[i]}</div>
+  const images = [
+    'https://images.unsplash.com/photo-1518605368461-1ee7e163b27b?q=80&w=600&auto=format&fit=crop', // Football turf
+    'https://images.unsplash.com/photo-1540747913346-19e32dc3e97e?q=80&w=600&auto=format&fit=crop', // Stadium
+    'https://images.unsplash.com/photo-1624880357913-a853bfb20920?q=80&w=600&auto=format&fit=crop', // Badminton
+    'https://images.unsplash.com/photo-1593341646782-e0b495cff86d?q=80&w=600&auto=format&fit=crop', // Cricket
+    'https://images.unsplash.com/photo-1511886929837-354d827aae26?q=80&w=600&auto=format&fit=crop', // Football action
+    'https://images.unsplash.com/photo-1519861531473-9200262188bf?q=80&w=600&auto=format&fit=crop', // Basketball
+    'https://images.unsplash.com/photo-1606130095817-48f5223e7bce?q=80&w=600&auto=format&fit=crop', // Sports gear
+    'https://images.unsplash.com/photo-1628779261073-1991d303af62?q=80&w=600&auto=format&fit=crop'  // Turf night
+  ];
+  
+  document.getElementById('instaGrid').innerHTML = images.map(img => `
+    <a href="#" class="instagram__item" style="background: url('${img}') center/cover;">
+      <div class="instagram__overlay">
+        <div class="instagram__stats">
+          <span>❤️ ${Math.floor(Math.random() * 500) + 100}</span>
+          <span>💬 ${Math.floor(Math.random() * 50) + 10}</span>
+        </div>
+        <div class="instagram__icon">📸</div>
+      </div>
+    </a>
   `).join('');
 }
 
